@@ -377,7 +377,7 @@ var INSTS = [
     notes:["开户过程中会核验内地储蓄卡，提前确认卡状态正常","填写邀请码的入口在开户流程内，别跳过那一步"],
     verify:"上传证件并完成人脸与储蓄卡核验",
     purpose:["储蓄与日常转账","港币 / 外币兑换","消费与缴费"] },
-  { id:"pa", type:"bank", name:"平安数字银行", sub:"内地访客开户 · NFC 读证", art:"assets/34e417cbe2c9.png",
+  { id:"pingan", type:"bank", name:"平安数字银行", sub:"内地访客开户 · NFC 读证", art:"assets/34e417cbe2c9.png",
     artAlt:"平安数字银行 PING AN DIGITAL BANK 标志", code:"GGBIBQ", codeName:"平安",
     who:["年满 18 周岁，内地访客到港开户","手机支持 NFC，可读取证件芯片"],
     docs:["内地身份证原件（带芯片）","港澳通行证（有效签注）","出入境记录 PDF（微信导出）","支持 NFC 的手机","内地常用手机号"],
@@ -621,6 +621,7 @@ function drillSteps(d){
 function startDrill(id){
   var inst = id === "records" ? null : byId(id);
   var d = DRILLS[id];
+  if (!d || (id !== "records" && !inst)){ toast("这家机构的模拟步骤还没准备好，请稍后再试"); return; }
   var name = id === "records" ? "导出出入境证明" : inst.name + " · 预演";
   var label = id === "records" ? "模拟导出" : "截图模拟";
   var steps = drillSteps(d), idx = 0, showTip = false;
