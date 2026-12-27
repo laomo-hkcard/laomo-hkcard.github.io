@@ -414,7 +414,7 @@ INSTS.forEach(function(inst){
   grid.appendChild(card);
 });
 
-/* official app downloads (data-type "download": shown under “全部” and “App下载”, hidden under bank/broker) */
+/* official app downloads (data-type "download": shown only under “App下载”, hidden under “全部”/bank/broker so the home page stays short) */
 var DOWNLOADS = [
   { name:"汇丰香港", sub:"HSBC HK App",
     ios:"https://apps.apple.com/hk/app/hsbc-hk-mobile-banking/id1164066737",
@@ -439,7 +439,7 @@ var DOWNLOADS = [
 var dlIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6.5 10.5L12 16l5.5-5.5M4 20h16"/></svg>';
 var extIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4L11 13M9 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/></svg>';
 var dlCard = document.createElement("article");
-dlCard.className = "card dl-card"; dlCard.dataset.type = "download";
+dlCard.className = "card dl-card hide"; dlCard.dataset.type = "download";
 dlCard.innerHTML =
   '<div class="card-in dl-in">' +
     '<div class="dl-head"><span class="dl-ico">' + dlIcon + '</span>' +
@@ -465,7 +465,9 @@ segBtns.forEach(function(btn){
     btn.classList.add("on");
     var f = btn.dataset.filter, visible = 0;
     document.querySelectorAll(".card").forEach(function(c){
-      var show = f === "all" || c.dataset.type === f;
+      var show = f === "download" ? c.dataset.type === "download"
+        : f === "all" ? c.dataset.type !== "download"
+        : c.dataset.type === f;
       c.classList.toggle("hide", !show);
       if (show) visible++;
     });
