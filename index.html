@@ -14,13 +14,13 @@
 <meta name="twitter:title" content="港卡模拟开户练习">
 <style>
 :root{
-  --bg:#edf3f2; --surface:#ffffff; --surface2:#f6faf9; --ink:#16211f; --muted:#6b7a76;
+  --bg:#edf3f2; --surface:#ffffff; --surface2:#f6faf9; --ink:#16211f; --muted:#6b7a76; --footer-ink:#3f514b;
   --line:#dfe8e5; --green:#0a8a63; --green-d:#06714f; --green-bg:#e7f6f0;
   --shadow:0 1px 2px rgba(20,50,44,.05),0 8px 24px rgba(20,50,44,.05);
   --radius:14px;
 }
 body.dark{
-  --bg:#0d1514; --surface:#16201e; --surface2:#1b2825; --ink:#e8f0ee; --muted:#9db3ad;
+  --bg:#0d1514; --surface:#16201e; --surface2:#1b2825; --ink:#e8f0ee; --muted:#9db3ad; --footer-ink:#c2d6cf;
   --line:#263633; --green:#2fbf92; --green-d:#2fbf92; --green-bg:#12332a;
   --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
 }
@@ -83,20 +83,12 @@ main{max-width:1060px;margin:0 auto;padding:26px 20px 10px}
 /* ---------- cards ---------- */
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
-  overflow:hidden;min-height:136px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
 .card:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--green) 40%,var(--line))}
-.card .art{position:absolute;top:0;right:0;height:100%;width:138px;object-fit:cover;object-position:center 66%;
-  -webkit-mask-image:linear-gradient(90deg,transparent,#000 20%);mask-image:linear-gradient(90deg,transparent,#000 20%)}
-.card-in{position:relative;z-index:2;padding:18px 126px 16px 18px}
+.card .art{display:block;width:100%;height:78px;object-fit:contain;padding:15px 22px;
+  background:#fff;border-bottom:1px solid var(--line)}
+.card-in{padding:16px 18px 18px}
 .card-top{display:flex;gap:12px;align-items:center}
-.logo{width:40px;height:40px;border-radius:10px;flex:none;display:grid;place-items:center;
-  font-weight:800;color:#fff;font-size:17px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
-.logo.hsbc{background:#fff;color:#db0011}
-.logo.za{background:#00b578;font-style:italic}
-.logo.pa{background:#f26a21;font-size:13px;line-height:1.15;text-align:center}
-.logo.ant{background:#1677ff}
-.logo.fosun{background:#f5821f;font-style:italic}
-.logo svg{width:26px;height:26px;display:block}
 .card h3{margin:0;font-size:17px;font-weight:800;white-space:nowrap}
 .card .sub{margin:3px 0 0;color:var(--muted);font-size:13px;white-space:nowrap}
 .card-actions{display:flex;align-items:center;gap:14px;margin-top:16px}
@@ -112,7 +104,32 @@ main{max-width:1060px;margin:0 auto;padding:26px 20px 10px}
 .empty{display:none;text-align:center;color:var(--muted);padding:44px 0;font-size:15px}
 .empty.show{display:block}
 
-footer{max-width:1060px;margin:0 auto;padding:34px 20px 40px;text-align:center;color:var(--muted);font-size:13px;line-height:1.9}
+/* download card */
+.dl-card{grid-column:1/-1}
+.dl-in{padding:20px 22px 8px}
+.dl-head{display:flex;align-items:center;gap:14px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.dl-ico{flex:none;width:44px;height:44px;border-radius:12px;background:var(--green-bg);color:var(--green-d);display:grid;place-items:center}
+.dl-ico svg{width:22px;height:22px}
+.dl-head h3{font-size:18px}
+.dl-row{display:flex;align-items:center;gap:16px;padding:13px 2px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.dl-who{min-width:180px}
+.dl-who b{font-size:15.5px;font-weight:800;white-space:nowrap}
+.dl-who small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px;white-space:nowrap}
+.dl-btns{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+.dl-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:40px;padding:8px 18px;
+  background:var(--green-bg);color:var(--green-d);border:1px solid color-mix(in srgb,var(--green) 35%,transparent);
+  border-radius:8px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;transition:background .15s}
+.dl-btn:hover{background:color-mix(in srgb,var(--green-bg) 55%,var(--green) 22%)}
+.dl-btn svg{width:15px;height:15px;flex:none}
+.dl-note{color:var(--muted);font-size:13px;line-height:1.7;margin:0;padding:13px 2px 14px}
+@media(max-width:620px){
+  .dl-in{padding:18px 16px 4px}
+  .dl-who{min-width:0}
+  .dl-btns{margin-left:0;width:100%}
+  .dl-btn{flex:1 1 42%;padding:8px 10px}
+}
+
+footer{max-width:1060px;margin:0 auto;padding:34px 20px calc(120px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));text-align:center;color:var(--footer-ink);font-size:13.5px;line-height:1.9}
 footer .fbrand{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--ink)}
 footer img{width:22px;height:22px;border-radius:6px;object-fit:cover;vertical-align:middle}
 
@@ -226,8 +243,9 @@ body.dark .warn{color:#f0b35e}
   .hero{min-height:300px}.hero-in{padding:30px 24px}
   .hero p{font-size:14.5px}
   .grid{grid-template-columns:1fr}
-  .card .art{width:124px}.card-in{padding-right:112px}
-  .sec-head{margin-top:28px}.seg{margin-left:0}
+  .card .art{height:72px;padding:13px 18px}
+  .sec-head{margin-top:28px}.seg{margin-left:0;max-width:100%}
+  .seg button{padding:6px 14px;white-space:nowrap}
   .code{font-size:16px}
 }
 
@@ -277,7 +295,7 @@ body.dark .warn{color:#f0b35e}
 .mock .m-btn{margin-top:16px;background:#f5821f;color:#fff;text-align:center;font-weight:700;
   padding:13px;border-radius:11px;font-size:15px}
 </style>
-<script src="img1.js"></script><script src="img2.js"></script><script src="img3.js"></script><script src="img4.js"></script><script src="img5.js"></script><script src="img6.js"></script><script src="img7.js"></script><script src="img8.js"></script><script src="img9.js"></script><script src="img10.js"></script><script src="img11.js"></script><script src="img12.js"></script><script src="img13.js"></script><script src="img14.js"></script><script src="img15.js"></script><script>(function(){function fix(root){var m=window.__IMG__||{};function one(el){if(!el||!el.getAttribute)return;['src','href'].forEach(function(a){var v=el.getAttribute&&el.getAttribute(a);if(v&&m[v])el.setAttribute(a,m[v]);});if(el.style&&el.style.backgroundImage){var bg=el.style.backgroundImage;Object.keys(m).forEach(function(k){if(bg.indexOf(k)>-1)el.style.backgroundImage=bg.split(k).join(m[k]);});}}if(root.nodeType===1)one(root);if(root.querySelectorAll)root.querySelectorAll('img,[style]').forEach(one);try{for(var i=0;i<document.styleSheets.length;i++){var rules=document.styleSheets[i].cssRules;if(!rules)continue;for(var j=0;j<rules.length;j++){var r=rules[j];if(r.style&&r.style.backgroundImage){var bg2=r.style.backgroundImage;Object.keys(m).forEach(function(k){if(bg2.indexOf(k)>-1)r.style.backgroundImage=bg2.split(k).join(m[k]);});}}}}catch(e){}}document.addEventListener('DOMContentLoaded',function(){fix(document);new MutationObserver(function(ms){ms.forEach(function(mu){mu.addedNodes.forEach(fix);if(mu.type==='attributes')fix(mu.target);});}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['src','style']});});})();</script></head>
+<script src="img1.js"></script><script src="img2.js"></script><script src="img3.js"></script><script src="img4.js"></script><script src="img5.js"></script><script src="img6.js"></script><script src="img7.js"></script><script src="img8.js"></script><script src="img9.js"></script><script src="img10.js"></script><script src="img11.js"></script><script src="img12.js"></script><script src="img13.js"></script><script src="img14.js"></script><script>(function(){function fix(root){var m=window.__IMG__||{};function one(el){if(!el||!el.getAttribute)return;['src','href'].forEach(function(a){var v=el.getAttribute&&el.getAttribute(a);if(v&&m[v])el.setAttribute(a,m[v]);});if(el.style&&el.style.backgroundImage){var bg=el.style.backgroundImage;Object.keys(m).forEach(function(k){if(bg.indexOf(k)>-1)el.style.backgroundImage=bg.split(k).join(m[k]);});}}if(root.nodeType===1)one(root);if(root.querySelectorAll)root.querySelectorAll('img,[style]').forEach(one);try{for(var i=0;i<document.styleSheets.length;i++){var rules=document.styleSheets[i].cssRules;if(!rules)continue;for(var j=0;j<rules.length;j++){var r=rules[j];if(r.style&&r.style.backgroundImage){var bg2=r.style.backgroundImage;Object.keys(m).forEach(function(k){if(bg2.indexOf(k)>-1)r.style.backgroundImage=bg2.split(k).join(m[k]);});}}}}catch(e){}}document.addEventListener('DOMContentLoaded',function(){fix(document);new MutationObserver(function(ms){ms.forEach(function(mu){mu.addedNodes.forEach(fix);if(mu.type==='attributes')fix(mu.target);});}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['src','style']});});})();</script></head>
 <body>
 
 <header>
@@ -320,6 +338,7 @@ body.dark .warn{color:#f0b35e}
       <button type="button" class="on" data-filter="all">全部</button>
       <button type="button" data-filter="bank">银行</button>
       <button type="button" data-filter="broker">券商</button>
+      <button type="button" data-filter="download">App下载</button>
     </div>
   </div>
 
@@ -340,36 +359,36 @@ body.dark .warn{color:#f0b35e}
 
 <script>
 var INSTS = [
-  { id:"hsbc", type:"bank", name:"汇丰香港", sub:"内地预申请 · 到港启用", logo:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12 8 4.5v15Z" fill="#db0011"/><path d="M22.5 12 16 4.5v15Z" fill="#db0011"/><path d="M8 4.5h8L12 12Z" fill="#fff" stroke="#d8d8d8" stroke-width=".6"/><path d="M8 19.5h8L12 12Z" fill="#fff" stroke="#d8d8d8" stroke-width=".6"/></svg>', logoCls:"hsbc", art:"assets/7088a9668a2f.jpg",
-    artAlt:"香港红色双层电车插画", code:"Q92Q3W", codeName:"汇丰",
+  { id:"hsbc", type:"bank", name:"汇丰香港", sub:"内地预申请 · 到港启用", art:"assets/e01b44e2f676.png",
+    artAlt:"汇丰香港 HSBC 标志", code:"Q92Q3W", codeName:"汇丰",
     who:["年满 18 周岁，持有有效内地身份证与港澳通行证","可在内地先在线预申请，到港后再完成启用"],
     docs:["内地身份证原件","港澳通行证（有效签注）","出入境记录 PDF（微信导出）","内地常用手机号，可接收短信"],
     notes:["预申请时留意填写邀请码，提交后一般不能补填","到港启用时保持手机能接收短信、能打开邮箱里的 PDF"],
     verify:"到港后按提示完成身份核验与账户启用",
     purpose:["储蓄与日常转账","港币 / 外币兑换","投资理财"] },
-  { id:"za", type:"bank", name:"众安银行", sub:"旅客身份 · 储蓄卡核验", logo:"Z", logoCls:"za", art:"assets/7d74a55f30e0.jpg",
-    artAlt:"香港天星小轮插画", code:"LRCXD7", codeName:"众安",
+  { id:"za", type:"bank", name:"众安银行", sub:"旅客身份 · 储蓄卡核验", art:"assets/16a52941ce90.png",
+    artAlt:"众安银行 ZA Bank 标志", code:"LRCXD7", codeName:"众安",
     who:["年满 18 周岁，以旅客身份到港办理","持有内地身份证与港澳通行证"],
     docs:["内地身份证原件","港澳通行证（有效签注）","出入境记录 PDF（微信导出）","内地储蓄卡（用于核验）","内地常用手机号"],
     notes:["开户过程中会核验内地储蓄卡，提前确认卡状态正常","填写邀请码的入口在开户流程内，别跳过那一步"],
     verify:"上传证件并完成人脸与储蓄卡核验",
     purpose:["储蓄与日常转账","港币 / 外币兑换","消费与缴费"] },
-  { id:"pa", type:"bank", name:"平安数字银行", sub:"内地访客开户 · NFC 读证", logo:"平安", logoCls:"pa", art:"assets/7072b0226aa0.jpg",
-    artAlt:"香港摩天轮插画", code:"GGBIBQ", codeName:"平安",
+  { id:"pa", type:"bank", name:"平安数字银行", sub:"内地访客开户 · NFC 读证", art:"assets/39c210d8ce3c.png",
+    artAlt:"平安数字银行 PING AN DIGITAL BANK 标志", code:"GGBIBQ", codeName:"平安",
     who:["年满 18 周岁，内地访客到港开户","手机支持 NFC，可读取证件芯片"],
     docs:["内地身份证原件（带芯片）","港澳通行证（有效签注）","出入境记录 PDF（微信导出）","支持 NFC 的手机","内地常用手机号"],
     notes:["NFC 读证时把证件贴紧手机背部，保持不动几秒","邀请码在开户流程中填写，提前复制好"],
     verify:"用手机 NFC 读取证件芯片并完成人脸核验",
     purpose:["储蓄与日常转账","港币 / 外币兑换","投资理财"] },
-  { id:"ant", type:"bank", name:"蚂蚁银行香港", sub:"内地访客 · 储蓄与投资", logo:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 16.5 12 4.5l6.5 12"/><path d="M8.4 12.8h7.2"/><path d="M4 20.2Q12 22.8 20 20.2" stroke-width="1.8"/></svg>', logoCls:"ant", art:"assets/b8e143f07ce6.jpg",
-    artAlt:"香港石狮与天际线插画", code:"", codeName:"",
+  { id:"ant", type:"bank", name:"蚂蚁银行香港", sub:"内地访客 · 储蓄与投资", art:"assets/dd543f88c7e3.png",
+    artAlt:"蚂蚁银行香港 ANT BANK 标志", code:"", codeName:"",
     who:["年满 18 周岁，内地访客到港开户","持有内地身份证与港澳通行证"],
     docs:["内地身份证原件","港澳通行证（有效签注）","出入境记录 PDF（微信导出）","内地常用手机号"],
     notes:["储蓄与投资功能在同一账户内，开户时按提示选择","正式开户前先确认 App 内的最新资格要求"],
     verify:"上传证件并完成人脸核验",
     purpose:["储蓄与日常转账","投资理财","港币 / 外币兑换"] },
-  { id:"fosun", type:"broker", name:"复星国际证券", sub:"品种选择与风险测评", logo:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5 7 17.5 12 8.5l5 9 4.5-11"/></svg>', logoCls:"fosun", art:"assets/d7490f8330f5.jpg",
-    artAlt:"老虎与香港天际线插画", code:"VCHG5H", codeName:"复星",
+  { id:"fosun", type:"broker", name:"复星国际证券", sub:"品种选择与风险测评", art:"assets/0b4874da70dc.png",
+    artAlt:"复星 FOSUN 标志", code:"VCHG5H", codeName:"复星",
     who:["年满 18 周岁，持有内地身份证","开户前需完成风险测评问卷"],
     docs:["内地身份证原件","港澳通行证或护照","内地常用手机号","本人名下银行卡（出入金）"],
     notes:["先想好要交易的品种（港股 / 美股等），测评按真实情况作答","邀请码在注册环节填写，提交前再核对一遍"],
@@ -387,7 +406,6 @@ INSTS.forEach(function(inst){
   card.innerHTML =
     '<img class="art" src="'+inst.art+'" alt="'+inst.artAlt+'" loading="eager" decoding="async">' +
     '<div class="card-in"><div class="card-top">' +
-      '<div class="logo '+inst.logoCls+'" aria-hidden="true">'+inst.logo+'</div>' +
       '<div><h3>'+inst.name+'</h3><p class="sub">'+inst.sub+'</p></div>' +
     '</div><div class="card-actions">' +
       '<button type="button" class="start" data-start="'+inst.id+'">开始模拟 '+arrow+'</button>' +
@@ -395,6 +413,49 @@ INSTS.forEach(function(inst){
     '</div></div>';
   grid.appendChild(card);
 });
+
+/* official app downloads (data-type "download": shown under “全部” and “App下载”, hidden under bank/broker) */
+var DOWNLOADS = [
+  { name:"汇丰香港", sub:"HSBC HK App",
+    ios:"https://apps.apple.com/hk/app/hsbc-hk-mobile-banking/id1164066737",
+    android:"https://play.google.com/store/apps/details?id=hk.com.hsbc.hsbchkmobilebanking",
+    apk:"https://www.hsbc.com.hk/zh-hk/ways-to-bank/mobile-apps/banking/" },
+  { name:"众安银行", sub:"ZA Bank",
+    ios:"https://apps.apple.com/hk/app/za-bank/id1477150600",
+    android:"https://play.google.com/store/apps/details?id=com.zhongan.ibank",
+    apk:"https://bank.za.group/hk/app-download" },
+  { name:"平安数字银行", sub:"Ping An Digital Bank",
+    ios:"https://apps.apple.com/cn/app/%E5%B9%B3%E5%AE%89%E6%95%B0%E5%AD%97%E9%93%B6%E8%A1%8C/id1505282324",
+    android:"https://play.google.com/store/apps/details?id=com.paobank.mobilebank.personal",
+    apk:"https://www.pingandb.com/tc/", apkLabel:"官网下载" },
+  { name:"蚂蚁银行香港", sub:"ANT BANK",
+    ios:"https://apps.apple.com/cn/app/%E8%9E%9E%E8%9F%BB%E9%8A%80%E8%A1%8C-%E9%A6%99%E6%B8%AF/id1494094567",
+    android:"https://play.google.com/store/apps/details?id=com.alipay.antbank.hk.portal",
+    apk:"https://www.antbank.hk/home?lang=zh_hk" },
+  { name:"复星国际证券", sub:"星财富 App",
+    ios:"https://apps.apple.com/hk/app/%E6%98%9F%E8%B2%A1%E5%AF%8C-%E6%B8%AF%E8%82%A1%E7%BE%8E%E8%82%A1-%E6%9C%9F%E6%AC%8A-%E5%85%A8%E7%90%83%E7%90%86%E8%B2%A1-a%E8%82%A1%E9%80%9A-etf-%E4%BA%A4%E6%98%93/id1629355060",
+    official:"https://h5.fotechwealth.com/xcz-internet-technology/mobileTips.html" }
+];
+var dlIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6.5 10.5L12 16l5.5-5.5M4 20h16"/></svg>';
+var extIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4L11 13M9 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/></svg>';
+var dlCard = document.createElement("article");
+dlCard.className = "card dl-card"; dlCard.dataset.type = "download";
+dlCard.innerHTML =
+  '<div class="card-in dl-in">' +
+    '<div class="dl-head"><span class="dl-ico">' + dlIcon + '</span>' +
+      '<div><h3>官方 App 下载</h3><p class="sub">五家机构 · 练完去官方渠道下载正式 App</p></div></div>' +
+    DOWNLOADS.map(function(d){
+      var btns = "";
+      if (d.ios) btns += '<a class="dl-btn" href="' + d.ios + '" target="_blank" rel="noopener noreferrer" aria-label="' + d.name + ' iOS 版（App Store）">iOS · App Store ' + extIcon + '</a>';
+      if (d.android) btns += '<a class="dl-btn" href="' + d.android + '" target="_blank" rel="noopener noreferrer" aria-label="' + d.name + ' Android 版（Google Play）">Android · Google Play ' + extIcon + '</a>';
+      if (d.apk) btns += '<a class="dl-btn" href="' + d.apk + '" target="_blank" rel="noopener noreferrer" aria-label="' + d.name + ' ' + (d.apkLabel || "Android 官方 APK") + '（官网）">' + (d.apkLabel || "Android · 官方APK") + ' ' + extIcon + '</a>';
+      if (d.official) btns += '<a class="dl-btn" href="' + d.official + '" target="_blank" rel="noopener noreferrer">官方下载 ' + extIcon + '</a>';
+      return '<div class="dl-row"><div class="dl-who"><b>' + d.name + '</b><small>' + d.sub + '</small></div>' +
+        '<div class="dl-btns">' + btns + '</div></div>';
+    }).join("") +
+    '<p class="dl-note">安卓手机没有 Google Play 时，用「官方APK」到各机构官网下载安装。请认准官方应用商店 / 官网下载，不要安装来路不明的安装包。</p>' +
+  '</div>';
+grid.appendChild(dlCard);
 
 /* filter */
 var segBtns = document.querySelectorAll(".seg button");
