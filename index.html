@@ -446,10 +446,10 @@ dlCard.innerHTML =
       '<div><h3>官方 App 下载</h3><p class="sub">五家机构 · 练完去官方渠道下载正式 App</p></div></div>' +
     DOWNLOADS.map(function(d){
       var btns = "";
-      if (d.ios) btns += '<a class="dl-btn" href="' + d.ios + '" target="_blank" rel="noopener noreferrer" aria-label="' + d.name + ' iOS 版（App Store）">iOS · App Store ' + extIcon + '</a>';
-      if (d.android) btns += '<a class="dl-btn" href="' + d.android + '" target="_blank" rel="noopener noreferrer" aria-label="' + d.name + ' Android 版（Google Play）">Android · Google Play ' + extIcon + '</a>';
-      if (d.apk) btns += '<a class="dl-btn" href="' + d.apk + '" target="_blank" rel="noopener noreferrer" aria-label="' + d.name + ' ' + (d.apkLabel || "Android 官方 APK") + '（官网）">' + (d.apkLabel || "Android · 官方APK") + ' ' + extIcon + '</a>';
-      if (d.official) btns += '<a class="dl-btn" href="' + d.official + '" target="_blank" rel="noopener noreferrer">官方下载 ' + extIcon + '</a>';
+      if (d.ios) btns += '<a class="dl-btn" href="' + d.ios + '" target="_top" rel="noopener noreferrer" aria-label="' + d.name + ' iOS 版（App Store）">iOS · App Store ' + extIcon + '</a>';
+      if (d.android) btns += '<a class="dl-btn" href="' + d.android + '" target="_top" rel="noopener noreferrer" aria-label="' + d.name + ' Android 版（Google Play）">Android · Google Play ' + extIcon + '</a>';
+      if (d.apk) btns += '<a class="dl-btn" href="' + d.apk + '" target="_top" rel="noopener noreferrer" aria-label="' + d.name + ' ' + (d.apkLabel || "Android 官方 APK") + '（官网）">' + (d.apkLabel || "Android · 官方APK") + ' ' + extIcon + '</a>';
+      if (d.official) btns += '<a class="dl-btn" href="' + d.official + '" target="_top" rel="noopener noreferrer">官方下载 ' + extIcon + '</a>';
       return '<div class="dl-row"><div class="dl-who"><b>' + d.name + '</b><small>' + d.sub + '</small></div>' +
         '<div class="dl-btns">' + btns + '</div></div>';
     }).join("") +
