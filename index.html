@@ -122,6 +122,10 @@ main{max-width:1060px;margin:0 auto;padding:26px 20px 10px}
 .dl-btn:hover{background:color-mix(in srgb,var(--green-bg) 55%,var(--green) 22%)}
 .dl-btn svg{width:15px;height:15px;flex:none}
 .dl-note{color:var(--muted);font-size:13px;line-height:1.7;margin:0;padding:13px 2px 14px}
+.dl-link-box{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:13px 14px;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;line-height:1.65;
+  word-break:break-all;overflow-wrap:anywhere;-webkit-user-select:all;user-select:all}
+.sheet-cta .copybtn{flex:1}
 @media(max-width:620px){
   .dl-in{padding:18px 16px 4px}
   .dl-who{min-width:0}
@@ -294,18 +298,14 @@ body.dark .warn{color:#f0b35e}
 .mock .m-row:first-of-type{border-color:#f5821f;background:#fff6ee}
 .mock .m-btn{margin-top:16px;background:#f5821f;color:#fff;text-align:center;font-weight:700;
   padding:13px;border-radius:11px;font-size:15px}
-.dl-link-box{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:13px 14px;
-  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;line-height:1.65;
-  word-break:break-all;overflow-wrap:anywhere;-webkit-user-select:all;user-select:all}
-.sheet-cta .copybtn{flex:1}
 </style>
-<script src="img1.js"></script><script src="img2.js"></script><script src="img3.js"></script><script src="img4.js"></script><script src="img5.js"></script><script src="img6.js"></script><script src="img7.js"></script><script src="img8.js"></script><script src="img9.js"></script><script src="img10.js"></script><script src="img11.js"></script><script src="img12.js"></script><script src="img13.js"></script><script src="img14.js"></script><script>(function(){function fix(root){var m=window.__IMG__||{};function one(el){if(!el||!el.getAttribute)return;['src','href'].forEach(function(a){var v=el.getAttribute&&el.getAttribute(a);if(v&&m[v])el.setAttribute(a,m[v]);});if(el.style&&el.style.backgroundImage){var bg=el.style.backgroundImage;Object.keys(m).forEach(function(k){if(bg.indexOf(k)>-1)el.style.backgroundImage=bg.split(k).join(m[k]);});}}if(root.nodeType===1)one(root);if(root.querySelectorAll)root.querySelectorAll('img,[style]').forEach(one);try{for(var i=0;i<document.styleSheets.length;i++){var rules=document.styleSheets[i].cssRules;if(!rules)continue;for(var j=0;j<rules.length;j++){var r=rules[j];if(r.style&&r.style.backgroundImage){var bg2=r.style.backgroundImage;Object.keys(m).forEach(function(k){if(bg2.indexOf(k)>-1)r.style.backgroundImage=bg2.split(k).join(m[k]);});}}}}catch(e){}}document.addEventListener('DOMContentLoaded',function(){fix(document);new MutationObserver(function(ms){ms.forEach(function(mu){mu.addedNodes.forEach(fix);if(mu.type==='attributes')fix(mu.target);});}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['src','style']});});})();</script></head>
+</head>
 <body>
 
 <header>
   <div class="hbar">
     <div class="brand">
-      <img src="assets/244e1b869d65.png" alt="老莫头像">
+      <img src="assets/060f6c59c53e.png" alt="老莫头像">
       <span>老莫</span><small>港卡模拟开户练习</small>
     </div>
     <div class="hactions">
@@ -324,7 +324,7 @@ body.dark .warn{color:#f0b35e}
 
 <main>
   <section class="hero">
-    <img class="bg" src="assets/b9c441f5a00e.jpg" alt="香港维多利亚港夜色与红色出租车" fetchpriority="high" decoding="async">
+    <img class="bg" src="assets/0355cec6f0ed.jpg" alt="香港维多利亚港夜色与红色出租车" fetchpriority="high" decoding="async">
     <div class="hero-in">
       <div class="hk"><span class="tag">HK</span><span>HONG KONG</span></div>
       <h1>赴港开户，先练一遍</h1>
@@ -351,7 +351,7 @@ body.dark .warn{color:#f0b35e}
 </main>
 
 <footer>
-  <span class="fbrand"><img src="assets/244e1b869d65.png" alt="">老莫</span>
+  <span class="fbrand"><img src="assets/060f6c59c53e.png" alt="">老莫</span>
   &nbsp;·&nbsp; 独立教学模拟，非机构官方服务<br>
   预演里请勿填写真实证件号码；正式开户请以各机构官方 App 与最新要求为准。
 </footer>
@@ -363,35 +363,35 @@ body.dark .warn{color:#f0b35e}
 
 <script>
 var INSTS = [
-  { id:"hsbc", type:"bank", name:"汇丰香港", sub:"内地预申请 · 到港启用", art:"assets/e01b44e2f676.png",
+  { id:"hsbc", type:"bank", name:"汇丰香港", sub:"内地预申请 · 到港启用", art:"assets/ef53db818716.png",
     artAlt:"汇丰香港 HSBC 标志", code:"Q92Q3W", codeName:"汇丰",
     who:["年满 18 周岁，持有有效内地身份证与港澳通行证","可在内地先在线预申请，到港后再完成启用"],
     docs:["内地身份证原件","港澳通行证（有效签注）","出入境记录 PDF（微信导出）","内地常用手机号，可接收短信"],
     notes:["预申请时留意填写邀请码，提交后一般不能补填","到港启用时保持手机能接收短信、能打开邮箱里的 PDF"],
     verify:"到港后按提示完成身份核验与账户启用",
     purpose:["储蓄与日常转账","港币 / 外币兑换","投资理财"] },
-  { id:"za", type:"bank", name:"众安银行", sub:"旅客身份 · 储蓄卡核验", art:"assets/16a52941ce90.png",
+  { id:"za", type:"bank", name:"众安银行", sub:"旅客身份 · 储蓄卡核验", art:"assets/eb80f94a86c5.png",
     artAlt:"众安银行 ZA Bank 标志", code:"LRCXD7", codeName:"众安",
     who:["年满 18 周岁，以旅客身份到港办理","持有内地身份证与港澳通行证"],
     docs:["内地身份证原件","港澳通行证（有效签注）","出入境记录 PDF（微信导出）","内地储蓄卡（用于核验）","内地常用手机号"],
     notes:["开户过程中会核验内地储蓄卡，提前确认卡状态正常","填写邀请码的入口在开户流程内，别跳过那一步"],
     verify:"上传证件并完成人脸与储蓄卡核验",
     purpose:["储蓄与日常转账","港币 / 外币兑换","消费与缴费"] },
-  { id:"pa", type:"bank", name:"平安数字银行", sub:"内地访客开户 · NFC 读证", art:"assets/39c210d8ce3c.png",
+  { id:"pa", type:"bank", name:"平安数字银行", sub:"内地访客开户 · NFC 读证", art:"assets/34e417cbe2c9.png",
     artAlt:"平安数字银行 PING AN DIGITAL BANK 标志", code:"GGBIBQ", codeName:"平安",
     who:["年满 18 周岁，内地访客到港开户","手机支持 NFC，可读取证件芯片"],
     docs:["内地身份证原件（带芯片）","港澳通行证（有效签注）","出入境记录 PDF（微信导出）","支持 NFC 的手机","内地常用手机号"],
     notes:["NFC 读证时把证件贴紧手机背部，保持不动几秒","邀请码在开户流程中填写，提前复制好"],
     verify:"用手机 NFC 读取证件芯片并完成人脸核验",
     purpose:["储蓄与日常转账","港币 / 外币兑换","投资理财"] },
-  { id:"ant", type:"bank", name:"蚂蚁银行香港", sub:"内地访客 · 储蓄与投资", art:"assets/dd543f88c7e3.png",
+  { id:"ant", type:"bank", name:"蚂蚁银行香港", sub:"内地访客 · 储蓄与投资", art:"assets/742dd5d56f83.png",
     artAlt:"蚂蚁银行香港 ANT BANK 标志", code:"", codeName:"",
     who:["年满 18 周岁，内地访客到港开户","持有内地身份证与港澳通行证"],
     docs:["内地身份证原件","港澳通行证（有效签注）","出入境记录 PDF（微信导出）","内地常用手机号"],
     notes:["储蓄与投资功能在同一账户内，开户时按提示选择","正式开户前先确认 App 内的最新资格要求"],
     verify:"上传证件并完成人脸核验",
     purpose:["储蓄与日常转账","投资理财","港币 / 外币兑换"] },
-  { id:"fosun", type:"broker", name:"复星国际证券", sub:"品种选择与风险测评", art:"assets/0b4874da70dc.png",
+  { id:"fosun", type:"broker", name:"复星国际证券", sub:"品种选择与风险测评", art:"assets/370775310092.png",
     artAlt:"复星 FOSUN 标志", code:"VCHG5H", codeName:"复星",
     who:["年满 18 周岁，持有内地身份证","开户前需完成风险测评问卷"],
     docs:["内地身份证原件","港澳通行证或护照","内地常用手机号","本人名下银行卡（出入金）"],
@@ -527,9 +527,56 @@ function head(title, sub){
     '</div><button type="button" class="x" aria-label="关闭">✕</button></div>';
 }
 sheet.addEventListener("click", function(e){
-  if (e.target.closest(".x")) closeSheet();
+  if (e.target.closest(".x,[data-close]")) closeSheet();
   var cp = e.target.closest("[data-copy]");
   if (cp) copyText(cp.dataset.copy, cp);
+});
+
+/* download fallback: the public page runs in a sandboxed iframe (e.g. inside WeChat)
+   that can block top-level navigation, so a tap may appear to do nothing. Keep the
+   normal href + target="_top" jump attempt, but also copy the link and show it in a
+   popup the user can long-press / paste into their phone browser. */
+function escHtml(s){
+  return String(s).replace(/[&<>"']/g, function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+  });
+}
+function copyDownloadLink(url, statusEl){
+  function ok(){ if (statusEl) statusEl.textContent = "如果没有自动跳转，链接已复制，粘贴到手机浏览器打开即可。"; }
+  function fail(){ if (statusEl) statusEl.textContent = "如果没有自动跳转，请长按下方网址复制，再粘贴到手机浏览器打开。"; }
+  function fallback(){
+    var ta = document.createElement("textarea");
+    ta.value = url; ta.setAttribute("readonly", "");
+    ta.style.position = "fixed"; ta.style.top = "0"; ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.focus(); ta.select();
+    try { ta.setSelectionRange(0, url.length); } catch(e){}
+    var done = false;
+    try { done = document.execCommand("copy"); } catch(e){}
+    document.body.removeChild(ta);
+    if (done) ok(); else fail();
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(ok, fallback);
+  } else fallback();
+}
+document.addEventListener("click", function(e){
+  var btn = e.target.closest ? e.target.closest(".dl-btn") : null;
+  if (!btn) return;
+  var url = btn.getAttribute("href");
+  if (!url) return;
+  var row = btn.closest(".dl-row");
+  var who = row ? row.querySelector(".dl-who b") : null;
+  var name = who ? who.textContent.trim() : "官方 App 下载";
+  var label = btn.textContent.replace(/\s+/g, " ").trim();
+  openSheet(head(name + " · " + label, "官方下载链接") +
+    '<p class="lead" id="dlCopyStatus">如果没有自动跳转，链接已复制，粘贴到手机浏览器打开即可。</p>' +
+    '<div class="dl-link-box" tabindex="0">' + escHtml(url) + '</div>' +
+    '<p class="note">也可以长按上方网址选中复制。微信里打不开时，换手机自带浏览器粘贴打开。</p>' +
+    '<div class="sheet-cta"><button type="button" class="copybtn" data-copy="' + escHtml(url) + '">复制链接</button>' +
+    '<button type="button" class="btn-primary" data-close>知道了</button></div>');
+  copyDownloadLink(url, document.getElementById("dlCopyStatus"));
+  /* no preventDefault: the anchor still attempts its normal target="_top" jump */
 });
 
 /* invite codes */
@@ -558,7 +605,7 @@ document.getElementById("btnHelp").addEventListener("click", function(){
 });
 
 /* screenshot drills: real step screenshots, caption + dock like the reference layout */
-var DRILLS = {"records": {"name": "导出出入境证明", "label": "模拟导出", "chapters": [{"title": "找到移民局小程序", "steps": [{"img": "assets/4d9c9ebfa0ff.jpg", "title": "微信搜索并打开「移民局12367」小程序", "tip": "微信搜索「移民局小程序」，认准标有「小程序」的移民局12367。这里用 iPhone 截图预演，不会查询或下载真实记录。"}, {"img": "assets/e25a36678375.jpg", "title": "点左侧「中国公民服务」", "tip": "在国家移民管理局政务服务平台首页，选择左侧带行李箱的入口。"}, {"img": "assets/f2ce83983ff7.jpg", "title": "在「查询业务」中点「出入境记录查询」", "tip": "向下找到「查询业务」。左上角是记录查询，下方的证件查询是另一项服务。"}]}, {"title": "核验身份并查询", "steps": [{"img": "assets/22de95bfd2c2.jpg", "title": "点选姓名和证件号码样本，再点「下一步」", "tip": "实际操作请在官方小程序内按提示登录。已登录时可能跳过此页。练习只用虚拟资料，不调用摄像头。"}, {"img": "assets/aba549ea9b8a.jpg", "title": "按银行要求选日期范围，再点「下一步」", "tip": "图中「三个月」只是示例。根据银行要求选择日期，确保覆盖需要证明的那次行程。"}, {"img": "assets/9de1928cd4d7.jpg", "title": "核对往来港澳通行证，点底部「查询」", "tip": "对照实际通关时使用的证件。本例使用往来港澳通行证。若列表缺少证件，可查看「添加其他证件」。"}]}, {"title": "核对记录并下载", "steps": [{"img": "assets/ede5fad1b11d.jpg", "title": "核对日期、口岸和证件，点「记录下载」", "tip": "若没有所需行程，先检查查询范围和所用证件。记录列表只是查询结果，不要截屏代替电子文件。"}, {"img": "assets/4fe31df20c76.jpg", "title": "点左下角「本地下载」", "tip": "确认标题为「出入境记录查询结果（电子文件）」。本例保存到手机，不需要授权给第三方。"}]}, {"title": "保存到手机", "steps": [{"img": "assets/a1c8a1e8987a.jpg", "title": "在文件预览页点右上角「…」", "tip": "看到微信文件预览后，还要选择保存位置。点右上角的三个点打开文件菜单。"}, {"img": "assets/b2d4826d2e0a.jpg", "title": "点「用其他应用打开」", "tip": "在底部菜单点蓝色四格图标，打开系统分享面板。文件含个人行程，不要转发给他人。"}, {"img": "assets/33a16a709625.jpg", "title": "点「保存到“文件”」，选择存放位置", "tip": "这是 iPhone 的保存菜单。选择文件夹后确认存储。安卓菜单可能不同，请按系统提示保存原始 PDF。"}]}]}, "hsbc": {"chapters": [{"title": "开户入口与申请原因", "steps": [{"img": "assets/6572634c3296.jpg", "title": "欢迎使用香港汇丰流动理财", "tip": "点「我没有任何账户」开始新客练习。"}, {"img": "assets/1a1ff45ae29c.jpg", "title": "选择汇丰 One", "tip": "本组截图使用汇丰 One。核对选项后点「立刻申请」。"}, {"img": "assets/152c5879ac7d.jpg", "title": "在香港开户的原因", "tip": "选择一项模拟原因，点继续。红框仅为原图标注。"}, {"img": "assets/acef2d4db2e6.jpg", "title": "活动二维码与邀请码", "tip": "邀请码为预演附加项，可留空。活动二维码只做模拟，不调用相机。", "invite": "Q92Q3W"}]}, {"title": "联络资料与身份证明", "steps": [{"img": "assets/54d00bff3f3b.jpg", "title": "提供电子邮箱", "tip": "点邮箱框选择示例邮箱，不会发送邮件。"}, {"img": "assets/38306701031d.jpg", "title": "国籍（国家或地区）", "tip": "选择模拟国籍，可以增加或移除第二项。"}, {"img": "assets/852c257d5f42.jpg", "title": "选择身份证明文件", "tip": "本次使用往来港澳通行证样本。"}, {"img": "assets/48237ee700a8.jpg", "title": "验证手机号码", "tip": "点号码框选择样本，不收发真实短信。"}, {"img": "assets/528bd83cfb07.jpg", "title": "申请前准备", "tip": "核对截图中的准备事项，再点「确认并继续」。"}]}, {"title": "位置、读证与出入境记录", "steps": [{"img": "assets/c0eae55f38ff.jpg", "title": "确认您的位置", "tip": "只使用在港位置样本，不读取设备位置。"}, {"img": "assets/81a62e35866c.jpg", "title": "扫描往来港澳通行证", "tip": "点「开始扫描」模拟读证，不访问设备 NFC。"}, {"img": "assets/e36dd19a23d8.jpg", "title": "上传出入境记录", "tip": "截图已附示例 PDF。可移除并重选，不访问本机文件。"}]}, {"title": "个人资料与税务身份", "steps": [{"img": "assets/3bf277181863.jpg", "title": "出生地", "tip": "点国家或地区选择示例出生地。"}, {"img": "assets/08b4a3c5657c.jpg", "title": "最高受教育程度", "tip": "选择一项模拟学历。"}, {"img": "assets/7d1c03879ae5.jpg", "title": "就业情况", "tip": "点选对应的模拟就业情况。"}, {"img": "assets/315c930134ec.jpg", "title": "税务居住地", "tip": "可勾选其他税务居住地。截图中的选项仅为示例。"}]}, {"title": "账户用途与资金安排", "steps": [{"img": "assets/077a3e361253.jpg", "title": "账户的主要用途", "tip": "可多选，至少保留一项用途。"}, {"img": "assets/e0ceaee7a05c.jpg", "title": "申请借记卡", "tip": "继续使用截图中的借记卡，或选择改用自动柜员机卡。"}, {"img": "assets/f84cd7aaab6d.jpg", "title": "转入账户及资金来源", "tip": "选择转入方，再勾选至少一项资金来源。"}, {"img": "assets/4c1641946f42.jpg", "title": "资产及预计存入金额", "tip": "两个下拉框可分别调整模拟金额范围。"}, {"img": "assets/6be8be621dc5.jpg", "title": "登记转数快", "tip": "可同意或稍后再说。此处不会登记真实服务。"}]}, {"title": "分行、投资与开户结果", "steps": [{"img": "assets/3358b34204f8.jpg", "title": "选择服务分行", "tip": "使用图中的旺角分行或改选其他示例分行。"}, {"img": "assets/c20347a046ce.jpg", "title": "是否同时开立投资账户", "tip": "两个按钮都可练习。截图标注的是「稍后再说」。"}, {"img": "assets/aa18a66a366a.jpg", "title": "开户结果 · 模拟", "tip": "向上滑动或点账户详情查看模拟结果，再点「立即注册手机银行」。"}]}]}, "pingan": {"chapters": [{"title": "手机注册与登录设置", "steps": [{"img": "assets/7ee238cd65ea.jpg", "title": "平安数字银行首页", "tip": "点橙色「开户」按钮，进入模拟注册。"}, {"img": "assets/030ec8c98e23.jpg", "title": "本人实名手机号与验证码", "tip": "依次点手机号和验证码，选择内置样本后确认，不会发送短信。"}, {"img": "assets/6809ec94a574.jpg", "title": "设置登录密码", "tip": "两行都选用同一份预设密码样本，不接受真实密码。"}]}, {"title": "证件、条件与协议", "steps": [{"img": "assets/7d336a5d5f1a.jpg", "title": "选择证件类型", "tip": "本次档案为内地访客，点红框内的内地居民身份证。"}, {"img": "assets/c698b1845774.jpg", "title": "开户条件", "tip": "核对截图中的条件后点「立即开户」。"}, {"img": "assets/73f7c662690e.jpg", "title": "开户协议", "tip": "可以点开各项说明。点「同意」只在练习中生效。"}]}, {"title": "地址、读证与税务身份", "steps": [{"img": "assets/90becfef3ff5.jpg", "title": "居住及通讯地址", "tip": "可沿用已打码的地址，或点击地址行选择示例。"}, {"img": "assets/17d4b2ddfbd5.jpg", "title": "NFC 读取身份证", "tip": "点击「开始识别」进行模拟读证，不会调用手机 NFC。"}, {"img": "assets/7d65580d603e.jpg", "title": "税务身份", "tip": "点选两组示例身份后继续。图中选择不代表你的实际税务身份。"}]}, {"title": "其他信息与文件提交", "steps": [{"img": "assets/dcee7ebf30f7.jpg", "title": "开户用途及职业状态", "tip": "可调整两行的模拟选项，也可以沿用截图中的示例。"}, {"img": "assets/7fde06e24d18.jpg", "title": "提交出入境文件", "tip": "可移除并重新选择示例 PDF，也可以模拟电邮提交或稍后提交。"}, {"img": "assets/6720a8af0399.jpg", "title": "推荐码 / 优惠码", "tip": "可跳过推荐码。确认仅用于模拟，不会登记邀请关系。", "invite": "GGBIBQ"}]}, {"title": "投资账户选择", "steps": [{"img": "assets/e346f98e20c2.jpg", "title": "同步开通投资账户", "tip": "任选一个分支结束本环节，不会开通真实账户。"}]}]}, "za": {"chapters": [{"title": "访港旅客与联系方式", "steps": [{"img": "assets/624ace27691b.jpg", "title": "立即开户", "tip": "点红框里的「立即开户」。已有账户登录不在练习范围内。"}, {"img": "assets/2cd66dc62fc5.jpg", "title": "你的证件类型", "tip": "本次样本是访港旅客，用内地居民身份证样本。"}, {"img": "assets/e690706c3f7b.jpg", "title": "你的手机号码", "tip": "点号码栏填入预留手机号样本，核对两项授权后继续。"}, {"img": "assets/076d848ef885.jpg", "title": "是否有邀请码？", "tip": "可以填入站内邀请码，也可以选「无邀请码，进入下一步」。", "invite": "LRCXD7"}, {"img": "assets/892aa88e83d8.jpg", "title": "你的电子邮箱", "tip": "点邮箱栏填入示例地址。不会发送邮件。"}]}, {"title": "身份核验与个人资料", "steps": [{"img": "assets/ff46f2cadab8.jpg", "title": "NFC 感应识别身份证", "tip": "点「开始识别」模拟读取，或点左下角改用拍摄模式。不会访问设备。"}, {"img": "assets/ac127723bacd.jpg", "title": "税务居民身份", "tip": "截图中的税务选择仅为示例。根据模拟情景选择并核对声明。"}, {"img": "assets/5798b04af725.jpg", "title": "你的职业信息", "tip": "点职业类型选择样本。截图中的职业并非推荐答案。"}, {"img": "assets/85fdb7730f1a.jpg", "title": "你的开户目的", "tip": "可以多选，至少保留一个练习选项。"}]}, {"title": "登录及银行卡验证", "steps": [{"img": "assets/52b913c231c6.jpg", "title": "设置登录用户名", "tip": "点用户名栏选择符合图示规则的虚构用户名。"}, {"img": "assets/0cd84ccffbf6.jpg", "title": "银行卡信息验证", "tip": "点银行卡号和手机号，匹配同一张样本卡的预留号码。"}]}, {"title": "出入境记录与结果", "steps": [{"img": "assets/39d7fd8b390c.jpg", "title": "上传出入境记录", "tip": "在绿色上传框中选取本次行程的 PDF 或 ZIP 样本，不需要真实文件。"}, {"img": "assets/4b0ce92d7945.jpg", "title": "开户成功 · 模拟", "tip": "此页是结果示例，并不代表实际获批。点右上角「完成」结束开户环节。"}]}]}, "ant": {"chapters": [{"title": "开户与服务选择", "steps": [{"img": "assets/012d6cc27667.jpg", "title": "选择开户入口", "tip": "选择「開啟銀行戶口」。画面来自实拍截图，推广信息仅作界面示例。"}, {"img": "assets/0481cd7b0feb.jpg", "title": "选择证件类型", "tip": "本次档案是只持内地居民身份证的访港旅客，选择下方证件。"}, {"img": "assets/d6857e00efeb.jpg", "title": "选择账户服务", "tip": "选择仅储蓄，或同时练习投资开户。截图中的内地访客投资申请只展示基金服务，不含证券交易。"}]}, {"title": "手机与身份核验", "steps": [{"img": "assets/f687f3a30d09.jpg", "title": "模拟手机验证", "tip": "点手机号栏填入示例号码，再点「發送驗證碼」获取模拟验证码。不会发送短信。"}, {"img": "assets/a0e2a242fe0f.jpg", "title": "模拟核验内地身份证", "tip": "点「上傳內地身份證」，从样本中选实体证件原件。无需上传任何文件。"}, {"img": "assets/c8af29d6b2e6.jpg", "title": "模拟自拍验证", "tip": "点「開始自拍」，选择面部清晰无遮挡的示例。不会调用摄像头。"}]}, {"title": "资产与安全设置", "steps": [{"img": "assets/4e9a5efb31f6.jpg", "title": "核对资产情况", "tip": "核对开户目的、工作情况及资金来源。点相应栏目可切换示例，实际办理时请如实填写。"}, {"img": "assets/05325b715717.jpg", "title": "模拟设置密码与授权", "tip": "点密码格填入模拟密码，核对转账限额和条款。FPS 与推广授权可以单独切换，无需输入真实密码。"}]}, {"title": "投资账户（选练）", "steps": [{"img": "assets/de1d4a5e0049.jpg", "title": "投资账户补充资料", "tip": "核对学历、收入、净资产和投资经验，点「繼續」再模拟提交。没有标准答案，请勿照抄示例。"}]}]}, "fosun": {"chapters": [{"title": "注册星财富", "steps": [{"img": null, "title": "下载「星财富」App", "tip": "在应用商店下载复星国际证券的星财富 App，打开后进入注册。", "rows": ["星财富", "复星国际证券", "打开"]}, {"img": null, "title": "选择开户入口", "tip": "在首页点「立即开户」，选择证券账户开户。", "rows": ["立即开户", "已有账户登录"]}, {"img": null, "title": "手机号码注册", "tip": "填写内地手机号获取验证码。邀请码在注册环节填写，别漏掉。", "rows": ["区号 +86", "手机号码 •••• 3068", "获取验证码"], "invite": "VCHG5H"}, {"img": null, "title": "短信验证码", "tip": "输入短信验证码完成注册，验证码只填在官方 App 里。", "rows": ["验证码 ••••••", "重新发送"]}]}, {"title": "账户及身份", "steps": [{"img": null, "title": "账户持有人", "tip": "本次为个人申请，选择「个人」。", "rows": ["个人", "联名", "公司"]}, {"img": null, "title": "开户方式", "tip": "选择网上转账开户，后续用同名银行账户核证。", "rows": ["网上转账开户", "确认以个人名义开户"]}, {"img": null, "title": "选择身份验证证件", "tip": "内地访客选择内地身份证，按提示准备原件。", "rows": ["内地身份证", "香港或澳门永久居民身份证", "海外护照"]}, {"img": null, "title": "上传内地身份证", "tip": "拍摄身份证正反面，确保四角完整、反光不遮挡文字。", "rows": ["身份证 · 人像面", "身份证 · 国徽面"]}, {"img": null, "title": "确认个人资料", "tip": "核对姓名、出生日期、邮箱等资料与证件一致。", "rows": ["中文姓名 样本用户", "英文姓名 SAMPLE", "电子邮箱 sample@example.com"]}, {"img": null, "title": "居住及通讯地址", "tip": "填写居住地址，通讯地址如不同需另行填写。", "rows": ["居住地区 中国内地", "街道及门牌 样本住宅", "通讯地址 同居住地址"]}, {"img": null, "title": "地址证明", "tip": "上传近三个月地址证明，文件抬头需与申请人相符。", "rows": ["水电费单 / 银行结单", "文件抬头与申请人相符"]}]}, {"title": "财务与投资经验", "steps": [{"img": null, "title": "职业资料", "tip": "按实际情况填写学历、就业情况与行业。", "rows": ["学历 大学", "就业情况 受雇", "行业 设计服务"]}, {"img": null, "title": "财务状况", "tip": "填写年收入、资产与资金来源区间，如实选择。", "rows": ["年收入（港元）", "流动资产（港元）", "资金来源 工资"]}, {"img": null, "title": "投资经验", "tip": "选择样本情况，不影响实际交易权限。", "rows": ["暂无经验", "少于一年", "一年或以上"]}, {"img": null, "title": "风险承受能力测评", "tip": "按真实情况作答，不把高风险选项当作通关条件。", "rows": ["计划投资期限 1–3 年", "可承受的价格波动 小幅波动", "持仓出现亏损时 重新评估"]}, {"img": null, "title": "选择账户类别", "tip": "先想好要交易的品种，再选现金或保证金账户。", "rows": ["现金账户", "保证金账户"]}, {"img": null, "title": "选择交易市场", "tip": "可多选打算开通的市场。", "rows": ["港股", "美股", "期权", "理财"]}]}, {"title": "声明与签署", "steps": [{"img": null, "title": "声明确认", "tip": "逐项确认本人申请、资料真实等声明。", "rows": ["本人申请", "资料真实声明", "已核对实际受益人"]}, {"img": null, "title": "税务资料", "tip": "填写税务居住地与编号，确认是否为美国税务居民。", "rows": ["税务居住地 中国内地", "税务编号 SIM-••••", "美国税务居民 否"]}, {"img": null, "title": "香港投资者识别码", "tip": "查看投资者识别码说明并确认授权。", "rows": ["已查看投资者识别码说明", "模拟确认"]}, {"img": null, "title": "风险披露", "tip": "阅读风险说明，知悉投资可能亏损。", "rows": ["已阅读风险说明", "知悉投资可能亏损"]}, {"img": null, "title": "资料复核", "tip": "提交前逐项核对，邀请码再确认一遍。", "rows": ["姓名 / 证件 / 地址", "账户类别 / 市场", "确认并查看协议"]}, {"img": null, "title": "协议签署", "tip": "阅读模拟协议后签名确认。", "rows": ["已阅读模拟协议", "点击签名"]}]}, {"title": "同名核证及进度", "steps": [{"img": null, "title": "同名账户核证", "tip": "用本人同名银行账户转账核证，无需实际转账练习。", "rows": ["存入资金", "同名账户核证"]}, {"img": null, "title": "存入币种", "tip": "选择入金币种。", "rows": ["港元", "美元", "人民币"]}, {"img": null, "title": "关联银行账户", "tip": "选择本人香港个人银行账户关联。", "rows": ["香港个人银行账户", "其他银行账户"]}, {"img": null, "title": "入金方式", "tip": "选择一种入金方式。", "rows": ["FPS", "eDDA", "E-Banking", "ATM／柜台转账"]}, {"img": null, "title": "付款资料", "tip": "核对付款银行、账户与持有人姓名一致。", "rows": ["付款银行 示例银行", "付款账户 本人账户 · 0862", "账户持有人 样本用户"]}, {"img": null, "title": "选择模拟转账记录", "tip": "核对付款来源及账户尾号，只选本人同名记录。", "rows": ["本人同名转账 · 0862", "其他人转账 · 7890"]}, {"img": null, "title": "通知收款", "tip": "关联练习记录，不发送通知或款项。", "rows": ["已核对模拟转账凭证", "提交入金申请"]}, {"img": null, "title": "提交申请", "tip": "确认无误后提交开户申请。", "rows": ["提交申请", "完成"]}, {"img": null, "title": "等待审核", "tip": "正在检查虚拟资料，不会向机构发送信息。", "rows": ["等待审核中", "查看模拟通知"]}, {"img": null, "title": "开户完成 · 模拟", "tip": "这是模拟结果，未开立真实账户。", "rows": ["练习完成", "返回"]}]}]}};
+var DRILLS = {"records": {"name": "导出出入境证明", "label": "模拟导出", "chapters": [{"title": "找到移民局小程序", "steps": [{"img": "assets/191e04442d4a.jpg", "title": "微信搜索并打开「移民局12367」小程序", "tip": "微信搜索「移民局小程序」，认准标有「小程序」的移民局12367。这里用 iPhone 截图预演，不会查询或下载真实记录。"}, {"img": "assets/9d0fd2fe1e36.jpg", "title": "点左侧「中国公民服务」", "tip": "在国家移民管理局政务服务平台首页，选择左侧带行李箱的入口。"}, {"img": "assets/df121ab49b54.jpg", "title": "在「查询业务」中点「出入境记录查询」", "tip": "向下找到「查询业务」。左上角是记录查询，下方的证件查询是另一项服务。"}]}, {"title": "核验身份并查询", "steps": [{"img": "assets/80d86856216d.jpg", "title": "点选姓名和证件号码样本，再点「下一步」", "tip": "实际操作请在官方小程序内按提示登录。已登录时可能跳过此页。练习只用虚拟资料，不调用摄像头。"}, {"img": "assets/cec261cdb6f9.jpg", "title": "按银行要求选日期范围，再点「下一步」", "tip": "图中「三个月」只是示例。根据银行要求选择日期，确保覆盖需要证明的那次行程。"}, {"img": "assets/56ef101a24b0.jpg", "title": "核对往来港澳通行证，点底部「查询」", "tip": "对照实际通关时使用的证件。本例使用往来港澳通行证。若列表缺少证件，可查看「添加其他证件」。"}]}, {"title": "核对记录并下载", "steps": [{"img": "assets/4a558d5ca0fa.jpg", "title": "核对日期、口岸和证件，点「记录下载」", "tip": "若没有所需行程，先检查查询范围和所用证件。记录列表只是查询结果，不要截屏代替电子文件。"}, {"img": "assets/8dd485536dcf.jpg", "title": "点左下角「本地下载」", "tip": "确认标题为「出入境记录查询结果（电子文件）」。本例保存到手机，不需要授权给第三方。"}]}, {"title": "保存到手机", "steps": [{"img": "assets/60c2555c2e45.jpg", "title": "在文件预览页点右上角「…」", "tip": "看到微信文件预览后，还要选择保存位置。点右上角的三个点打开文件菜单。"}, {"img": "assets/9fad1446491f.jpg", "title": "点「用其他应用打开」", "tip": "在底部菜单点蓝色四格图标，打开系统分享面板。文件含个人行程，不要转发给他人。"}, {"img": "assets/f73ca8a97ad2.jpg", "title": "点「保存到“文件”」，选择存放位置", "tip": "这是 iPhone 的保存菜单。选择文件夹后确认存储。安卓菜单可能不同，请按系统提示保存原始 PDF。"}]}]}, "hsbc": {"chapters": [{"title": "开户入口与申请原因", "steps": [{"img": "assets/5b8041043c71.jpg", "title": "欢迎使用香港汇丰流动理财", "tip": "点「我没有任何账户」开始新客练习。"}, {"img": "assets/6b79642ee4eb.jpg", "title": "选择汇丰 One", "tip": "本组截图使用汇丰 One。核对选项后点「立刻申请」。"}, {"img": "assets/c83c4147988c.jpg", "title": "在香港开户的原因", "tip": "选择一项模拟原因，点继续。红框仅为原图标注。"}, {"img": "assets/dc0189d50f39.jpg", "title": "活动二维码与邀请码", "tip": "邀请码为预演附加项，可留空。活动二维码只做模拟，不调用相机。", "invite": "Q92Q3W"}]}, {"title": "联络资料与身份证明", "steps": [{"img": "assets/7ef576144ae4.jpg", "title": "提供电子邮箱", "tip": "点邮箱框选择示例邮箱，不会发送邮件。"}, {"img": "assets/96d00e4ff3a7.jpg", "title": "国籍（国家或地区）", "tip": "选择模拟国籍，可以增加或移除第二项。"}, {"img": "assets/2492fbbd3d66.jpg", "title": "选择身份证明文件", "tip": "本次使用往来港澳通行证样本。"}, {"img": "assets/6f32a011e47f.jpg", "title": "验证手机号码", "tip": "点号码框选择样本，不收发真实短信。"}, {"img": "assets/b331a32dc380.jpg", "title": "申请前准备", "tip": "核对截图中的准备事项，再点「确认并继续」。"}]}, {"title": "位置、读证与出入境记录", "steps": [{"img": "assets/7cc4d1cf0c22.jpg", "title": "确认您的位置", "tip": "只使用在港位置样本，不读取设备位置。"}, {"img": "assets/bba10b0fbf53.jpg", "title": "扫描往来港澳通行证", "tip": "点「开始扫描」模拟读证，不访问设备 NFC。"}, {"img": "assets/c871d5e02179.jpg", "title": "上传出入境记录", "tip": "截图已附示例 PDF。可移除并重选，不访问本机文件。"}]}, {"title": "个人资料与税务身份", "steps": [{"img": "assets/d4d89b4b0e32.jpg", "title": "出生地", "tip": "点国家或地区选择示例出生地。"}, {"img": "assets/863bf3c7c02c.jpg", "title": "最高受教育程度", "tip": "选择一项模拟学历。"}, {"img": "assets/6194d62b1480.jpg", "title": "就业情况", "tip": "点选对应的模拟就业情况。"}, {"img": "assets/571425dd87f7.jpg", "title": "税务居住地", "tip": "可勾选其他税务居住地。截图中的选项仅为示例。"}]}, {"title": "账户用途与资金安排", "steps": [{"img": "assets/973685cfc1b4.jpg", "title": "账户的主要用途", "tip": "可多选，至少保留一项用途。"}, {"img": "assets/3decb9f04db9.jpg", "title": "申请借记卡", "tip": "继续使用截图中的借记卡，或选择改用自动柜员机卡。"}, {"img": "assets/11b23826960a.jpg", "title": "转入账户及资金来源", "tip": "选择转入方，再勾选至少一项资金来源。"}, {"img": "assets/d82555bc8173.jpg", "title": "资产及预计存入金额", "tip": "两个下拉框可分别调整模拟金额范围。"}, {"img": "assets/edc9ddf630ee.jpg", "title": "登记转数快", "tip": "可同意或稍后再说。此处不会登记真实服务。"}]}, {"title": "分行、投资与开户结果", "steps": [{"img": "assets/a8f7940947cb.jpg", "title": "选择服务分行", "tip": "使用图中的旺角分行或改选其他示例分行。"}, {"img": "assets/6bcb580d7eed.jpg", "title": "是否同时开立投资账户", "tip": "两个按钮都可练习。截图标注的是「稍后再说」。"}, {"img": "assets/7bbc5e241f9b.jpg", "title": "开户结果 · 模拟", "tip": "向上滑动或点账户详情查看模拟结果，再点「立即注册手机银行」。"}]}]}, "pingan": {"chapters": [{"title": "手机注册与登录设置", "steps": [{"img": "assets/d42434597a1a.jpg", "title": "平安数字银行首页", "tip": "点橙色「开户」按钮，进入模拟注册。"}, {"img": "assets/047748814285.jpg", "title": "本人实名手机号与验证码", "tip": "依次点手机号和验证码，选择内置样本后确认，不会发送短信。"}, {"img": "assets/68d69fdb4fcd.jpg", "title": "设置登录密码", "tip": "两行都选用同一份预设密码样本，不接受真实密码。"}]}, {"title": "证件、条件与协议", "steps": [{"img": "assets/838d892296fc.jpg", "title": "选择证件类型", "tip": "本次档案为内地访客，点红框内的内地居民身份证。"}, {"img": "assets/052bec97169c.jpg", "title": "开户条件", "tip": "核对截图中的条件后点「立即开户」。"}, {"img": "assets/75c443e1b8a4.jpg", "title": "开户协议", "tip": "可以点开各项说明。点「同意」只在练习中生效。"}]}, {"title": "地址、读证与税务身份", "steps": [{"img": "assets/ca2297d01f53.jpg", "title": "居住及通讯地址", "tip": "可沿用已打码的地址，或点击地址行选择示例。"}, {"img": "assets/ed61d2241dd7.jpg", "title": "NFC 读取身份证", "tip": "点击「开始识别」进行模拟读证，不会调用手机 NFC。"}, {"img": "assets/21b90a5f2520.jpg", "title": "税务身份", "tip": "点选两组示例身份后继续。图中选择不代表你的实际税务身份。"}]}, {"title": "其他信息与文件提交", "steps": [{"img": "assets/dcd381e4aba0.jpg", "title": "开户用途及职业状态", "tip": "可调整两行的模拟选项，也可以沿用截图中的示例。"}, {"img": "assets/198d5b51d482.jpg", "title": "提交出入境文件", "tip": "可移除并重新选择示例 PDF，也可以模拟电邮提交或稍后提交。"}, {"img": "assets/14c217507e34.jpg", "title": "推荐码 / 优惠码", "tip": "可跳过推荐码。确认仅用于模拟，不会登记邀请关系。", "invite": "GGBIBQ"}]}, {"title": "投资账户选择", "steps": [{"img": "assets/facf284ecf32.jpg", "title": "同步开通投资账户", "tip": "任选一个分支结束本环节，不会开通真实账户。"}]}]}, "za": {"chapters": [{"title": "访港旅客与联系方式", "steps": [{"img": "assets/da4efa8b23b0.jpg", "title": "立即开户", "tip": "点红框里的「立即开户」。已有账户登录不在练习范围内。"}, {"img": "assets/fec5f41b8315.jpg", "title": "你的证件类型", "tip": "本次样本是访港旅客，用内地居民身份证样本。"}, {"img": "assets/1af2b112d249.jpg", "title": "你的手机号码", "tip": "点号码栏填入预留手机号样本，核对两项授权后继续。"}, {"img": "assets/8dfa761864b7.jpg", "title": "是否有邀请码？", "tip": "可以填入站内邀请码，也可以选「无邀请码，进入下一步」。", "invite": "LRCXD7"}, {"img": "assets/bb1a40c1151d.jpg", "title": "你的电子邮箱", "tip": "点邮箱栏填入示例地址。不会发送邮件。"}]}, {"title": "身份核验与个人资料", "steps": [{"img": "assets/c283b40fcf32.jpg", "title": "NFC 感应识别身份证", "tip": "点「开始识别」模拟读取，或点左下角改用拍摄模式。不会访问设备。"}, {"img": "assets/44d21b299743.jpg", "title": "税务居民身份", "tip": "截图中的税务选择仅为示例。根据模拟情景选择并核对声明。"}, {"img": "assets/a1a4e893b504.jpg", "title": "你的职业信息", "tip": "点职业类型选择样本。截图中的职业并非推荐答案。"}, {"img": "assets/9f930fc678bd.jpg", "title": "你的开户目的", "tip": "可以多选，至少保留一个练习选项。"}]}, {"title": "登录及银行卡验证", "steps": [{"img": "assets/2f83767b4c82.jpg", "title": "设置登录用户名", "tip": "点用户名栏选择符合图示规则的虚构用户名。"}, {"img": "assets/691af4e281bd.jpg", "title": "银行卡信息验证", "tip": "点银行卡号和手机号，匹配同一张样本卡的预留号码。"}]}, {"title": "出入境记录与结果", "steps": [{"img": "assets/aada7fc77fbb.jpg", "title": "上传出入境记录", "tip": "在绿色上传框中选取本次行程的 PDF 或 ZIP 样本，不需要真实文件。"}, {"img": "assets/3d17841dbfd0.jpg", "title": "开户成功 · 模拟", "tip": "此页是结果示例，并不代表实际获批。点右上角「完成」结束开户环节。"}]}]}, "ant": {"chapters": [{"title": "开户与服务选择", "steps": [{"img": "assets/c0413c1b1d8d.jpg", "title": "选择开户入口", "tip": "选择「開啟銀行戶口」。画面来自实拍截图，推广信息仅作界面示例。"}, {"img": "assets/8b4eedc0bc9b.jpg", "title": "选择证件类型", "tip": "本次档案是只持内地居民身份证的访港旅客，选择下方证件。"}, {"img": "assets/47eb26cf7ca2.jpg", "title": "选择账户服务", "tip": "选择仅储蓄，或同时练习投资开户。截图中的内地访客投资申请只展示基金服务，不含证券交易。"}]}, {"title": "手机与身份核验", "steps": [{"img": "assets/33d6eb865cce.jpg", "title": "模拟手机验证", "tip": "点手机号栏填入示例号码，再点「發送驗證碼」获取模拟验证码。不会发送短信。"}, {"img": "assets/80de7945c716.jpg", "title": "模拟核验内地身份证", "tip": "点「上傳內地身份證」，从样本中选实体证件原件。无需上传任何文件。"}, {"img": "assets/5ab0ac4a92c2.jpg", "title": "模拟自拍验证", "tip": "点「開始自拍」，选择面部清晰无遮挡的示例。不会调用摄像头。"}]}, {"title": "资产与安全设置", "steps": [{"img": "assets/9a15b022a6e8.jpg", "title": "核对资产情况", "tip": "核对开户目的、工作情况及资金来源。点相应栏目可切换示例，实际办理时请如实填写。"}, {"img": "assets/848928c3a24c.jpg", "title": "模拟设置密码与授权", "tip": "点密码格填入模拟密码，核对转账限额和条款。FPS 与推广授权可以单独切换，无需输入真实密码。"}]}, {"title": "投资账户（选练）", "steps": [{"img": "assets/ccb790320bde.jpg", "title": "投资账户补充资料", "tip": "核对学历、收入、净资产和投资经验，点「繼續」再模拟提交。没有标准答案，请勿照抄示例。"}]}]}, "fosun": {"chapters": [{"title": "注册星财富", "steps": [{"img": null, "title": "下载「星财富」App", "tip": "在应用商店下载复星国际证券的星财富 App，打开后进入注册。", "rows": ["星财富", "复星国际证券", "打开"]}, {"img": null, "title": "选择开户入口", "tip": "在首页点「立即开户」，选择证券账户开户。", "rows": ["立即开户", "已有账户登录"]}, {"img": null, "title": "手机号码注册", "tip": "填写内地手机号获取验证码。邀请码在注册环节填写，别漏掉。", "rows": ["区号 +86", "手机号码 •••• 3068", "获取验证码"], "invite": "VCHG5H"}, {"img": null, "title": "短信验证码", "tip": "输入短信验证码完成注册，验证码只填在官方 App 里。", "rows": ["验证码 ••••••", "重新发送"]}]}, {"title": "账户及身份", "steps": [{"img": null, "title": "账户持有人", "tip": "本次为个人申请，选择「个人」。", "rows": ["个人", "联名", "公司"]}, {"img": null, "title": "开户方式", "tip": "选择网上转账开户，后续用同名银行账户核证。", "rows": ["网上转账开户", "确认以个人名义开户"]}, {"img": null, "title": "选择身份验证证件", "tip": "内地访客选择内地身份证，按提示准备原件。", "rows": ["内地身份证", "香港或澳门永久居民身份证", "海外护照"]}, {"img": null, "title": "上传内地身份证", "tip": "拍摄身份证正反面，确保四角完整、反光不遮挡文字。", "rows": ["身份证 · 人像面", "身份证 · 国徽面"]}, {"img": null, "title": "确认个人资料", "tip": "核对姓名、出生日期、邮箱等资料与证件一致。", "rows": ["中文姓名 样本用户", "英文姓名 SAMPLE", "电子邮箱 sample@example.com"]}, {"img": null, "title": "居住及通讯地址", "tip": "填写居住地址，通讯地址如不同需另行填写。", "rows": ["居住地区 中国内地", "街道及门牌 样本住宅", "通讯地址 同居住地址"]}, {"img": null, "title": "地址证明", "tip": "上传近三个月地址证明，文件抬头需与申请人相符。", "rows": ["水电费单 / 银行结单", "文件抬头与申请人相符"]}]}, {"title": "财务与投资经验", "steps": [{"img": null, "title": "职业资料", "tip": "按实际情况填写学历、就业情况与行业。", "rows": ["学历 大学", "就业情况 受雇", "行业 设计服务"]}, {"img": null, "title": "财务状况", "tip": "填写年收入、资产与资金来源区间，如实选择。", "rows": ["年收入（港元）", "流动资产（港元）", "资金来源 工资"]}, {"img": null, "title": "投资经验", "tip": "选择样本情况，不影响实际交易权限。", "rows": ["暂无经验", "少于一年", "一年或以上"]}, {"img": null, "title": "风险承受能力测评", "tip": "按真实情况作答，不把高风险选项当作通关条件。", "rows": ["计划投资期限 1–3 年", "可承受的价格波动 小幅波动", "持仓出现亏损时 重新评估"]}, {"img": null, "title": "选择账户类别", "tip": "先想好要交易的品种，再选现金或保证金账户。", "rows": ["现金账户", "保证金账户"]}, {"img": null, "title": "选择交易市场", "tip": "可多选打算开通的市场。", "rows": ["港股", "美股", "期权", "理财"]}]}, {"title": "声明与签署", "steps": [{"img": null, "title": "声明确认", "tip": "逐项确认本人申请、资料真实等声明。", "rows": ["本人申请", "资料真实声明", "已核对实际受益人"]}, {"img": null, "title": "税务资料", "tip": "填写税务居住地与编号，确认是否为美国税务居民。", "rows": ["税务居住地 中国内地", "税务编号 SIM-••••", "美国税务居民 否"]}, {"img": null, "title": "香港投资者识别码", "tip": "查看投资者识别码说明并确认授权。", "rows": ["已查看投资者识别码说明", "模拟确认"]}, {"img": null, "title": "风险披露", "tip": "阅读风险说明，知悉投资可能亏损。", "rows": ["已阅读风险说明", "知悉投资可能亏损"]}, {"img": null, "title": "资料复核", "tip": "提交前逐项核对，邀请码再确认一遍。", "rows": ["姓名 / 证件 / 地址", "账户类别 / 市场", "确认并查看协议"]}, {"img": null, "title": "协议签署", "tip": "阅读模拟协议后签名确认。", "rows": ["已阅读模拟协议", "点击签名"]}]}, {"title": "同名核证及进度", "steps": [{"img": null, "title": "同名账户核证", "tip": "用本人同名银行账户转账核证，无需实际转账练习。", "rows": ["存入资金", "同名账户核证"]}, {"img": null, "title": "存入币种", "tip": "选择入金币种。", "rows": ["港元", "美元", "人民币"]}, {"img": null, "title": "关联银行账户", "tip": "选择本人香港个人银行账户关联。", "rows": ["香港个人银行账户", "其他银行账户"]}, {"img": null, "title": "入金方式", "tip": "选择一种入金方式。", "rows": ["FPS", "eDDA", "E-Banking", "ATM／柜台转账"]}, {"img": null, "title": "付款资料", "tip": "核对付款银行、账户与持有人姓名一致。", "rows": ["付款银行 示例银行", "付款账户 本人账户 · 0862", "账户持有人 样本用户"]}, {"img": null, "title": "选择模拟转账记录", "tip": "核对付款来源及账户尾号，只选本人同名记录。", "rows": ["本人同名转账 · 0862", "其他人转账 · 7890"]}, {"img": null, "title": "通知收款", "tip": "关联练习记录，不发送通知或款项。", "rows": ["已核对模拟转账凭证", "提交入金申请"]}, {"img": null, "title": "提交申请", "tip": "确认无误后提交开户申请。", "rows": ["提交申请", "完成"]}, {"img": null, "title": "等待审核", "tip": "正在检查虚拟资料，不会向机构发送信息。", "rows": ["等待审核中", "查看模拟通知"]}, {"img": null, "title": "开户完成 · 模拟", "tip": "这是模拟结果，未开立真实账户。", "rows": ["练习完成", "返回"]}]}]}};
 var ICONS = {
   list:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="4" cy="6" r="1" fill="currentColor"/><circle cx="4" cy="12" r="1" fill="currentColor"/><circle cx="4" cy="18" r="1" fill="currentColor"/></svg>',
   back:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H5M11 5l-7 7 7 7"/></svg>',
@@ -649,53 +696,6 @@ function startDrill(id){
 }
 document.getElementById("btnExport").addEventListener("click", function(){ startDrill("records"); });
 
-/* download fallback: the public page runs in a sandboxed iframe (e.g. inside WeChat)
-   that can block top-level navigation, so a tap may appear to do nothing. Keep the
-   normal href + target="_top" jump attempt, but also copy the link and show it in a
-   popup the user can long-press / paste into their phone browser. */
-function escHtml(s){
-  return String(s).replace(/[&<>"']/g, function(c){
-    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
-  });
-}
-function copyDownloadLink(url, statusEl){
-  function ok(){ if (statusEl) statusEl.textContent = "如果没有自动跳转，链接已复制，粘贴到手机浏览器打开即可。"; }
-  function fail(){ if (statusEl) statusEl.textContent = "如果没有自动跳转，请长按下方网址复制，再粘贴到手机浏览器打开。"; }
-  function fallback(){
-    var ta = document.createElement("textarea");
-    ta.value = url; ta.setAttribute("readonly", "");
-    ta.style.position = "fixed"; ta.style.top = "0"; ta.style.opacity = "0";
-    document.body.appendChild(ta);
-    ta.focus(); ta.select();
-    try { ta.setSelectionRange(0, url.length); } catch(e){}
-    var done = false;
-    try { done = document.execCommand("copy"); } catch(e){}
-    document.body.removeChild(ta);
-    if (done) ok(); else fail();
-  }
-  if (navigator.clipboard && navigator.clipboard.writeText){
-    navigator.clipboard.writeText(url).then(ok, fallback);
-  } else fallback();
-}
-document.addEventListener("click", function(e){
-  var btn = e.target.closest ? e.target.closest(".dl-btn") : null;
-  if (!btn) return;
-  var url = btn.getAttribute("href");
-  if (!url) return;
-  var row = btn.closest(".dl-row");
-  var who = row ? row.querySelector(".dl-who b") : null;
-  var name = who ? who.textContent.trim() : "官方 App 下载";
-  var label = btn.textContent.replace(/\s+/g, " ").trim();
-  openSheet(head(name + " · " + label, "官方下载链接") +
-    '<p class="lead" id="dlCopyStatus">如果没有自动跳转，链接已复制，粘贴到手机浏览器打开即可。</p>' +
-    '<div class="dl-link-box" tabindex="0">' + escHtml(url) + '</div>' +
-    '<p class="note">也可以长按上方网址选中复制。微信里打不开时，换手机自带浏览器粘贴打开。</p>' +
-    '<div class="sheet-cta"><button type="button" class="copybtn" data-copy="' + escHtml(url) + '">复制链接</button>' +
-    '<button type="button" class="btn-primary" data-close>知道了</button></div>');
-  copyDownloadLink(url, document.getElementById("dlCopyStatus"));
-  /* no preventDefault: the anchor still attempts its normal target="_top" jump */
-});
-
 /* conditions */
 function byId(id){ return INSTS.filter(function(i){ return i.id === id; })[0]; }
 function list(items){ return '<ul class="tick-list">' + items.map(function(t){ return '<li>'+t+'</li>'; }).join("") + '</ul>'; }
@@ -719,5 +719,8 @@ grid.addEventListener("click", function(e){
   if (c) openCond(byId(c.dataset.cond));
 });
 </script>
-</body>
+<script src="img1.js"></script><script src="img2.js"></script><script src="img3.js"></script><script src="img4.js"></script><script src="img5.js"></script><script src="img6.js"></script><script src="img7.js"></script><script src="img8.js"></script><script src="img9.js"></script><script src="img10.js"></script><script src="img11.js"></script><script src="img12.js"></script><script src="img13.js"></script><script src="img14.js"></script><script>
+(function(){function fix(root){(root.querySelectorAll?root.querySelectorAll('img'):[]).forEach(function(im){var s=im.getAttribute('src');if(s&&window.__IMG__&&window.__IMG__[s])im.src=window.__IMG__[s];});}
+fix(document);new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType===1){if(n.tagName==='IMG')fix(n.parentNode||document);else fix(n);}});if(m.type==='attributes')fix(document);});}).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['src']});})();
+</script></body>
 </html>
