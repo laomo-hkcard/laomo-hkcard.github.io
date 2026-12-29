@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>开户指引 PDF</title>
+<style>body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#FBF6EE;color:#3A2416;display:flex;min-height:100vh;align-items:center;justify-content:center}
+.card{background:#fff;border-radius:24px;padding:36px 28px;max-width:420px;width:88%;text-align:center;box-shadow:0 12px 40px rgba(58,36,22,.12)}
+h1{font-size:24px;margin:0 0 8px}p{color:#6E5F55;margin:0 0 24px;line-height:1.6}
+button{display:block;width:100%;padding:16px;border:0;border-radius:14px;background:#F57819;color:#fff;font-size:17px;font-weight:700;margin-top:12px;cursor:pointer}
+button.ghost{background:#fff;color:#F57819;border:2px solid #F57819}
+#msg{margin-top:16px;font-size:14px;color:#6E5F55}</style></head>
+<body><div class="card"><h1 id="t">开户指引</h1><p>文件准备好后，可在线查看或下载保存。</p>
+<button id="view" disabled>加载中…</button><button id="dl" class="ghost" disabled>下载 PDF</button><div id="msg"></div></div>
+<script>
+var NAMES={hsbc:"汇丰香港开户攻略",za:"众安银行开卡指引",pingan:"平安数字银行开户攻略",ant:"蚂蚁银行香港开卡指引",fosun:"复星国际证券开户指引"};
+var COUNTS={hsbc:5,za:3,pingan:3,ant:2,fosun:2};
+var k=new URLSearchParams(location.search).get("f")||"hsbc";
+if(!NAMES[k])k="hsbc";
+document.getElementById("t").textContent=NAMES[k];
+document.title=NAMES[k];
+var loaded=0,total=COUNTS[k];
+for(var i=0;i<total;i++){var s=document.createElement("script");s.src="pdf-data/"+k+"-"+i+".js";s.onload=done;s.onerror=done;document.head.appendChild(s);}
+function done(){loaded++;document.getElementById("msg").textContent="加载中 "+loaded+"/"+total;if(loaded>=total)ready();}
+function blob(){var b64=window.__pdfChunks[k].join("");var bin=atob(b64);var arr=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)arr[i]=bin.charCodeAt(i);return new Blob([arr],{type:"application/pdf"});}
+function ready(){var v=document.getElementById("view"),d=document.getElementById("dl");v.disabled=false;d.disabled=false;v.textContent="在线查看 PDF";document.getElementById("msg").textContent="已准备好";
+v.onclick=function(){window.open(URL.createObjectURL(blob()),"_blank");};
+d.onclick=function(){var a=document.createElement("a");a.href=URL.createObjectURL(blob());a.download=NAMES[k]+".pdf";a.click();};}
+</script></body></html>
