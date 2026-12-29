@@ -14,7 +14,7 @@ button:disabled{opacity:.5}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
 var NAMES={hsbc:"汇丰香港开户攻略",za:"众安银行开卡指引",pingan:"平安数字银行开户攻略",ant:"蚂蚁银行香港开卡指引",fosun:"复星国际证券开户指引"};
-var COUNTS={hsbc:5,za:3,pingan:3,ant:2,fosun:2};
+var COUNTS={hsbc:15,za:9,pingan:9,ant:7,fosun:5};
 var k=new URLSearchParams(location.search).get("f")||"hsbc";
 if(!NAMES[k])k="hsbc";
 document.getElementById("t").textContent=NAMES[k];document.title=NAMES[k];
@@ -32,7 +32,7 @@ function ready(){
    document.getElementById("msg").textContent="共 "+pdf.numPages+" 页，向下滑动查看";
    var chain=Promise.resolve();
    for(var p=1;p<=pdf.numPages;p++)(function(p){chain=chain.then(function(){return pdf.getPage(p).then(function(page){
-     var vp=page.getViewport({scale:2});var c=document.createElement("canvas");c.width=vp.width;c.height=vp.height;
+     var vp=page.getViewport({scale:3});var c=document.createElement("canvas");c.width=vp.width;c.height=vp.height;
      document.getElementById("pages").appendChild(c);
      return page.render({canvasContext:c.getContext("2d"),viewport:vp}).promise;
    });});})(p);
